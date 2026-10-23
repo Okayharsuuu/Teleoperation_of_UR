@@ -1,0 +1,13 @@
+# Core: serial stream, math, real robot
+numpy
+pyserial
+ur_rtde
+
+# Simulation (Linux + NVIDIA GPU). Installs PyTorch as a dependency.
+# genesis-world
+
+# Learning extras
+matplotlib                 # learning/05 --plot
+opencv-contrib-python      # learning/09 ArUco
+
+# Tkinter is a system package on Linux:  sudo apt install python3-tk
