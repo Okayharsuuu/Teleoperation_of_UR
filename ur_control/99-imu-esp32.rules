@@ -1,0 +1,14 @@
+# Gives the haptic device's ESP32 a fixed name: /dev/imu_esp32
+#
+# Keep the line that matches your board's USB-to-serial chip.
+# Run `lsusb` with the ESP32 plugged in to see which one you have.
+#
+# Install:
+#   sudo cp 99-imu-esp32.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules && sudo udevadm trigger
+
+# Silicon Labs CP210x (most ESP32 DevKit boards)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", SYMLINK+="imu_esp32", MODE="0666"
+
+# WCH CH340 / CH341
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="imu_esp32", MODE="0666"
