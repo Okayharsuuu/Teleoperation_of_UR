@@ -1,5 +1,7 @@
 # Learning
 
+*Authors: Aman Sharma · ViTachyon Robotics, IIIT Delhi*
+
 This folder shows how the project got to the final product: the questions asked along the way, the small test programs used to answer them, and what each one taught.
 
 Everything here is for understanding and debugging. The code that actually ran on the device and the robot is in [`../final_product`](../final_product).

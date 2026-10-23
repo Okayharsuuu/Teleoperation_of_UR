@@ -1,5 +1,7 @@
 # Hardware
 
+*Authors: Aman Sharma · ViTachyon Robotics, IIIT Delhi*
+
 ## Components
 
 | Part | Role |

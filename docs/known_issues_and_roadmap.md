@@ -1,5 +1,7 @@
 # Known issues and roadmap
 
+*Authors: Aman Sharma · ViTachyon Robotics, IIIT Delhi*
+
 ## Known issues
 
 **The arm passes through the table in simulation.** Joint angles are written straight into the arm every frame with `set_dofs_position`, which skips collision handling. Driving the arm through joint position control, so the physics engine is involved, should fix this.

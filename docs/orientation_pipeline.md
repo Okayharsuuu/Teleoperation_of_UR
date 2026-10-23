@@ -1,5 +1,7 @@
 # Orientation pipeline
 
+*Authors: Aman Sharma · ViTachyon Robotics, IIIT Delhi*
+
 All quaternions are `[w, x, y, z]`, scalar first. `A ⊗ B` is the Hamilton product. Every constant below is checked against its name in [`learning/04_quaternion_math/test_quaternions.py`](../learning/04_quaternion_math/test_quaternions.py).
 
 ## The problem

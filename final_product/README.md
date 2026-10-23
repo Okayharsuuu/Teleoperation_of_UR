@@ -1,5 +1,7 @@
 # Final Product
 
+*Authors: Aman Sharma · ViTachyon Robotics, IIIT Delhi*
+
 This folder holds the code and CAD that actually ran during the project: the firmware inside the haptic device, the Genesis simulation, and the script that drove the real UR7e over RTDE.
 
 These files are kept exactly as they were used. Experiments, test scripts and the reasoning behind the design live in [`../learning`](../learning).

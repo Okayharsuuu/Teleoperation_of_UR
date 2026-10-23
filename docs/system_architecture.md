@@ -1,5 +1,7 @@
 # System architecture
 
+*Authors: Aman Sharma · ViTachyon Robotics, IIIT Delhi*
+
 ## Pipeline
 
 ```

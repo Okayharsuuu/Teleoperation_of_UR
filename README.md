@@ -106,9 +106,10 @@ The hardest part was the **frame mapping**. The IMU sits upright in the handle, 
 | ROS 2 integration | Planned |
 | Force feedback | Planned |
 
-## Author
+## Authors
 
-**Aman Sharma**, B.Tech Materials Engineering, IIT Jodhpur
+- **Aman Sharma**, B.Tech Materials Engineering, IIT Jodhpur
+- **ViTachyon Robotics**, IIIT Delhi
 
 ## License
 
